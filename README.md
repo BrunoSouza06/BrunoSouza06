@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá, eu sou o Bruno 👋
 
-<!--
-**BrunoSouza06/BrunoSouza06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estagiário de desenvolvimento e estudante de Ciência da Computação na FECAP. No dia a dia trabalho com VB.NET e SQL Server em um ERP corporativo e desenvolvo projetos pessoais de desenvolvimento web full stack.
 
-Here are some ideas to get you started:
+## 💼 O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Manutenção e desenvolvimento de ERP: regras de negócio, procedures, triggers, views e funções em T-SQL
+* Projetos pessoais e acadêmicos com React, Node.js, TypeScript e ASP.NET Core
+
+## 🛠️ Stack
+
+* VB.NET
+* Java
+* Node.js
+* SQL Server (T-SQL)
+* Supabase
+* React · Next.js · TypeScript
+* Git
+* Swagger
+
+## 🚀 Projetos
+
+### [FinanC+](https://github.com/BrunoSouza06/financ-plus)
+Sistema de controle financeiro pessoal: contas, categorias, transações, metas, recorrências, dashboard com gráficos e exportação CSV.  
+`React` `TypeScript` `Node.js` `Express` `Prisma` `Supabase`
+
+### [Sistema-Atendimentos](https://github.com/BrunoSouza06/Sistema-Atendimentos)
+Sistema de gestão de agendamentos com CRUD de clientes e agendamentos, e autenticação via Supabase Auth.  
+`ASP.NET Core` `Dapper` `Next.js` `TypeScript` `Tailwind` `PostgreSQL`
+
+### [ASA - Agentes Inteligentes para o Sucesso do Estudante](https://github.com/2026-2-NCC5/Projeto4)
+Projeto acadêmico (PI) de apoio à decisão para estudantes. Fui responsável pela modelagem do banco de dados.  
+`Expo` `React Native` `Node.js` `FastAPI` `PostgreSQL`
+
+### [Comedoria da Tia](https://github.com/2025-2-NCC3/Projeto2)
+Projeto acadêmico (PI) em grupo: aplicativo Android e painel web para gerenciar a cantina universitária da FECAP, com cadastro e login, perfil do aluno, pedidos e agendamento de refeições e recuperação de senha por e-mail.  
+`Java` `Android` `React` `Vite` `Supabase`
+
+## 📫 Contato
+
+* [LinkedIn](https://www.linkedin.com/in/bruno-souza-lima-448850263/)
+* E-mail: [brunoazuos@hotmail.com](mailto:brunoazuos@hotmail.com)
